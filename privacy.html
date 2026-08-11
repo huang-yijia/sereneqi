@@ -30,27 +30,33 @@
   <div class="wrap">
     <div class="brand">SereneQi 炁</div>
     <h1>Privacy Policy</h1>
-    <p class="sub">Last updated: July 21, 2026</p>
+    <p class="sub">Last updated: August 11, 2026</p>
 
-    <p class="pill">SereneQi requires an account and hosts follow-along courses. Here's exactly what we collect and why.</p>
+    <p class="pill">SereneQi requires an account, hosts follow-along courses, and offers an AI guide. Here's exactly what we collect and why.</p>
 
     <p>SereneQi is a meditation and follow-along practice app. You can meditate, run custom
-    practice timers, and watch follow-along courses uploaded by contracted teachers. This
+    practice timers, watch follow-along courses uploaded by contracted teachers, and chat with
+    an AI guide ("Ask the Sage" / 问道) about traditional wellness and destiny topics. This
     policy explains what we collect, how it is used, and your choices.</p>
 
     <h2>Information we collect</h2>
     <ul>
       <li><strong>Account information.</strong> You sign in with Sign in with Apple, Google,
-      or an email and password. Depending on the method, we receive an account identifier,
-      your email address, and a display name (which you can edit in the app).</li>
+      an email and password, or (in some regions) a phone number. Depending on the method, we
+      receive an account identifier, your email or phone, and a display name (which you can
+      edit in the app).</li>
+      <li><strong>Ask the Sage (问道) conversations.</strong> When you use the AI guide, the
+      messages you send — including any birth details (date, time, gender) you provide for a
+      destiny reading — and the AI's replies are processed to generate a response and saved to
+      your account as chat history so you can revisit them.</li>
       <li><strong>Content you create.</strong> If you become a contracted teacher, the videos,
       titles, descriptions, cover images, and column details you upload are stored so they can
       be shown to other users.</li>
       <li><strong>Teacher applications.</strong> If you apply to teach, we collect the legal
       name and contact detail (e.g. phone or WeChat) you provide.</li>
-      <li><strong>App data.</strong> Your saved routines, practice settings, and downloaded
-      videos are stored locally on your device. Records such as courses you created, reports
-      you file, and teachers you block are stored in our backend to run the service.</li>
+      <li><strong>App data.</strong> Your saved routines and practice settings are stored
+      locally on your device. Records such as courses you created, reports you file, and
+      teachers you block are stored in our backend to run the service.</li>
     </ul>
     <p>We do not use advertising identifiers, we show no ads, and we use no third-party
     analytics or tracking SDKs.</p>
@@ -58,17 +64,38 @@
     <h2>How we use your information</h2>
     <ul>
       <li>To create and secure your account and sign you in.</li>
-      <li>To provide the service — showing courses, playing videos, and running your practice.</li>
+      <li>To provide the service — showing courses, playing audio/video, running your practice,
+      and answering your Ask the Sage questions.</li>
       <li>To review teacher applications and moderate uploaded content (approve, reject, remove).</li>
       <li>To respond to reports of objectionable content and enforce our terms.</li>
     </ul>
 
     <h2>Third-party services</h2>
-    <p>We use Google Firebase (Authentication, Cloud Firestore, and Cloud Storage) for our
-    accounts, database, and video hosting, and Google Sign-In and Sign in with Apple for
-    authentication. Your information is processed and stored on their infrastructure on our
-    behalf. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy
-    information</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+    <p>We run our own backend and rely on the following infrastructure providers, who process
+    data on our behalf under their own security and privacy commitments:</p>
+    <ul>
+      <li><strong>Application hosting</strong> — Google Cloud Run (our server code; Google acts
+      only as our hosting provider).</li>
+      <li><strong>Database</strong> — Neon (managed PostgreSQL) stores your account, chat
+      history, courses, and related records.</li>
+      <li><strong>Media storage &amp; delivery</strong> — Cloudflare R2 stores audio, images,
+      and course videos.</li>
+      <li><strong>AI (Ask the Sage / 问道)</strong> — Alibaba Cloud's Qwen (通义千问) model
+      processes your chat messages to generate replies. Your messages are sent to Alibaba Cloud
+      only to produce the response.</li>
+      <li><strong>Sign-in</strong> — Sign in with Apple and Google Sign-In for authentication.</li>
+    </ul>
+    <p>See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>,
+    <a href="https://neon.tech/privacy-policy">Neon's</a>,
+    <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's</a>, and
+    <a href="https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy">Alibaba Cloud's</a>.</p>
+
+    <h2>AI guidance is not professional advice</h2>
+    <p>Ask the Sage (问道) is an AI feature for traditional-culture, wellness, and educational
+    reference only. Its responses are AI-generated and <strong>do not constitute medical
+    diagnosis, treatment, or prescription, nor financial advice or a prediction of the
+    future</strong>. Consult a licensed professional for health, and seek emergency care when
+    needed. You accept these terms before first use.</p>
 
     <h2>User-generated content &amp; moderation</h2>
     <p>Course videos are uploaded by contracted teachers and are reviewed before they become
@@ -83,9 +110,9 @@
 
     <h2>Data retention &amp; deletion</h2>
     <p>We keep your information while your account exists. You can request deletion of your
-    account and its data by emailing us at the address below; we will delete your account data
-    and any content you uploaded. Videos you downloaded to your own device stay on that device
-    until you remove them in the app or delete the app.</p>
+    account and its data — including your Ask the Sage chat history and any content you
+    uploaded — by emailing us at the address below, and we will delete it. Cached audio and
+    locally saved practice settings are removed when you delete the app.</p>
 
     <h2>Children's privacy</h2>
     <p>SereneQi is not directed to children under 13, and we do not knowingly collect personal
